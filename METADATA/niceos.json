@@ -1,0 +1,114 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-params-util:perl-params-util:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "gcc",
+      "perl",
+      "perl(Capture::Tiny)",
+      "perl(Config::AutoConf)",
+      "perl(Exporter)",
+      "perl(ExtUtils::MakeMaker) >= 6.52",
+      "perl(File::Spec) >= 0.82",
+      "perl(File::Spec::Functions)",
+      "perl(Scalar::Util) >= 1.18",
+      "perl(Test::Harness)",
+      "perl(Test::More) >= 0.47",
+      "perl(XSLoader) >= 0.22",
+      "perl(overload)",
+      "perl(strict)",
+      "perl(vars)",
+      "perl-devel"
+    ],
+    "Requires": [
+      "perl(Scalar::Util) >= 1.18",
+      "perl(XSLoader) >= 0.22"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-Params-Util@1.102-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "5a80a23476553c4812c1b04199269c4a58b3a2b646502b7db817555a05027f8d",
+  "metadata_format": 2,
+  "package_dir": "perl-Params-Util",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-Params-Util.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "Params-Util-1.102.tar.gz",
+        "gost12": "ecb07d23b8930ba085b5995c3f3c48dbffb2a29cd87641bd6cac1b1a773c3142",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "Params-Util-1.102.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/authors/id/R/RE/REHSACK/Params-Util-1.102.tar.gz",
+        "sha256": "499bb1b482db24fda277a51525596ad092c2bd51dd508fa8fec2e9f849097402",
+        "size": 194986,
+        "token": "https://cpan.metacpan.org/authors/id/R/RE/REHSACK/Params-Util-1.102.tar.gz",
+        "wanted": "Params-Util-1.102.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.102-1",
+    "gost12": "a615c8a2a822acd203e284f9cf341195ab66be2f86ca15dc8c81f36331d73484",
+    "license": "GPL-1.0-or-later OR Artistic-1.0-Perl",
+    "name_tag": "perl-Params-Util",
+    "preprocessed_sha256": "971c8a6527bf4b7c7dc399a3d291efb25eb5fbdbaad5e82bf248450aedd87de7",
+    "release": "1",
+    "sha256": "6ad8acdd23e4d16ab3b55cc86a85a6d0036688c1bed201216b351b0d4b8833f8",
+    "summary": "Simple standalone parameter-checking functions for Perl",
+    "url": "https://metacpan.org/release/Params-Util",
+    "version": "1.102"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org"
+    ]
+  }
+}

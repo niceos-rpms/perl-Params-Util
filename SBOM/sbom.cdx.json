@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Params-Util"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Params-Util",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Params-Util"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.102-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "6ad8acdd23e4d16ab3b55cc86a85a6d0036688c1bed201216b351b0d4b8833f8"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "5a80a23476553c4812c1b04199269c4a58b3a2b646502b7db817555a05027f8d"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Params-Util@1.102-1",
+      "type": "library",
+      "version": "1.102-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "499bb1b482db24fda277a51525596ad092c2bd51dd508fa8fec2e9f849097402"
+        }
+      ],
+      "name": "Params-Util-1.102.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/authors/id/R/RE/REHSACK/Params-Util-1.102.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "Params-Util-1.102.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Params-Util"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Params-Util",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Params-Util"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.102-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "6ad8acdd23e4d16ab3b55cc86a85a6d0036688c1bed201216b351b0d4b8833f8"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "5a80a23476553c4812c1b04199269c4a58b3a2b646502b7db817555a05027f8d"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Params-Util@1.102-1",
+      "type": "library",
+      "version": "1.102-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

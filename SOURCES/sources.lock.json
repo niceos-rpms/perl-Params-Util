@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "Params-Util-1.102.tar.gz",
+      "gost12": "ecb07d23b8930ba085b5995c3f3c48dbffb2a29cd87641bd6cac1b1a773c3142",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "Params-Util-1.102.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/authors/id/R/RE/REHSACK/Params-Util-1.102.tar.gz",
+      "sha256": "499bb1b482db24fda277a51525596ad092c2bd51dd508fa8fec2e9f849097402",
+      "size": 194986,
+      "token": "https://cpan.metacpan.org/authors/id/R/RE/REHSACK/Params-Util-1.102.tar.gz",
+      "wanted": "Params-Util-1.102.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-Params-Util",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.102-1",
+    "name": "perl-Params-Util",
+    "release": "1",
+    "version": "1.102"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-Params-Util.spec",
+    "gost12": "a615c8a2a822acd203e284f9cf341195ab66be2f86ca15dc8c81f36331d73484",
+    "preprocessed_sha256": "971c8a6527bf4b7c7dc399a3d291efb25eb5fbdbaad5e82bf248450aedd87de7",
+    "sha256": "6ad8acdd23e4d16ab3b55cc86a85a6d0036688c1bed201216b351b0d4b8833f8"
+  }
+}
